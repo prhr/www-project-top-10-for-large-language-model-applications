@@ -487,9 +487,9 @@ langgraph-sdk==0.1.48 ; python_version >= "3.11" and python_version < "4.0" \
 langgraph==0.2.60 ; python_version >= "3.11" and python_version < "4.0" \
     --hash=sha256:0c454a04f358e8eb0d75cf05d129ae7d10fce1bda1b53d328ec346c718d57e56 \
     --hash=sha256:24d1779e0506de5f8de57ffc7422f176a5f42caa342b8f8492a9a1763f8f9f48
-langsmith==0.2.7 ; python_version >= "3.11" and python_version < "4.0" \
-    --hash=sha256:0996d12622b56ff21414ab8b5c16cbe3ff389a3668fa3fd1d82475bd57e5bc9e \
-    --hash=sha256:ae7a0620e9fc4da2b2e4ef7beccdadb0f9009cca0fd71ac08d372660639e2fab
+langsmith==0.8.18 ; python_version >= "3.11" and python_version < "4.0" \
+    --hash=sha256:32dde9c0e67e053e0fb738921fc8ced768af7b8fa83d7a0e3fd63597cf8776dd \
+    --hash=sha256:3940183349993faef48e6c7d08e4822ee9cefd906b362d0e3c2d650314d2f282
 marshmallow==3.23.2 ; python_version >= "3.11" and python_version < "4.0" \
     --hash=sha256:bcaf2d6fd74fb1459f8450e85d994997ad3e70036452cbfa4ab685acb19479b3 \
     --hash=sha256:c448ac6455ca4d794773f00bae22c2f351d62d739929f761dce5eacb5c468d7f
